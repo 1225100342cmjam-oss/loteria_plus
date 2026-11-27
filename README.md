@@ -27,4 +27,15 @@
 
 #Ronda 7 
 
+<img width="1031" height="1008" alt="image" src="https://github.com/user-attachments/assets/4f8a5f1b-fd60-4c34-b658-3f6898c48ceb" />
+<img width="791" height="957" alt="image" src="https://github.com/user-attachments/assets/54d229d0-1939-4c42-93a1-e0761582bed1" />
+
+#Ronda 9
+
+<img width="670" height="894" alt="image" src="https://github.com/user-attachments/assets/c2b528bc-7713-4265-8695-c580a6434211" />
+
+<img width="720" height="1600" alt="9345b3d4-a66f-4b07-b3a0-c97d80f89453" src="https://github.com/user-attachments/assets/24e9997e-48c0-4506-af5c-44fcca12de2f" />
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/39a8e2bc-19ee-4c0b-8d0b-e369bb6637ec" />
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/5e7c5ff3-e382-495b-8aa4-826f055c898e" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/9def1365-6cd8-4c62-a761-16775931acf8" />
 
